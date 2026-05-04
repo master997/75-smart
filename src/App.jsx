@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, lazy, Suspense } from "react";
 import {
   loadData,
   saveData,
@@ -12,12 +12,13 @@ import {
   clearAllData,
 } from "./utils/storage";
 import TasksTab from "./components/TasksTab";
-import CalendarTab from "./components/CalendarTab";
-import StatsTab from "./components/StatsTab";
-import SettingsTab from "./components/SettingsTab";
-import AboutTab from "./components/AboutTab";
 import ResetModal from "./components/ResetModal";
 import VictoryModal from "./components/VictoryModal";
+
+const CalendarTab = lazy(() => import("./components/CalendarTab"));
+const StatsTab = lazy(() => import("./components/StatsTab"));
+const AboutTab = lazy(() => import("./components/AboutTab"));
+const SettingsTab = lazy(() => import("./components/SettingsTab"));
 
 const TABS = [
   { id: "tasks", label: "Tasks" },
@@ -271,20 +272,31 @@ function TabNavigation({ tabs, activeTab, onTabChange }) {
 }
 
 function TabContent({ activeTab, data, setData }) {
+  let content;
   switch (activeTab) {
     case "tasks":
-      return <TasksTab data={data} setData={setData} />;
+      content = <TasksTab data={data} setData={setData} />;
+      break;
     case "calendar":
-      return <CalendarTab data={data} />;
+      content = <CalendarTab data={data} />;
+      break;
     case "stats":
-      return <StatsTab data={data} />;
+      content = <StatsTab data={data} />;
+      break;
     case "about":
-      return <AboutTab />;
+      content = <AboutTab />;
+      break;
     case "settings":
-      return <SettingsTab data={data} setData={setData} />;
+      content = <SettingsTab data={data} setData={setData} />;
+      break;
     default:
       return null;
   }
+  return (
+    <Suspense fallback={<div className="py-12 text-center text-gray-700 text-sm">Loading...</div>}>
+      {content}
+    </Suspense>
+  );
 }
 
 export default App;
