@@ -15,8 +15,7 @@ function TasksTab({ data, setData, onStartChallenge }) {
   const todayKey = getTodayKey();
   const todayLog = data.dailyLogs[todayKey] || { completed: [], allComplete: false, reflection: "" };
   const completedIds = todayLog.completed;
-  const warningCheck = checkForWarning(data);
-  const showWarning = warningCheck.showWarning && !warningDismissed;
+  const showWarning = checkForWarning(data).showWarning && !warningDismissed;
 
   const handleToggleTask = (ruleId) => {
     const newCompleted = completedIds.includes(ruleId)
@@ -25,7 +24,6 @@ function TasksTab({ data, setData, onStartChallenge }) {
 
     const allComplete = newCompleted.length === data.rules.length;
     const wasComplete = todayLog.allComplete;
-
     const streakDelta = allComplete && !wasComplete ? 1 : !allComplete && wasComplete ? -1 : 0;
 
     const newData = {
@@ -62,34 +60,15 @@ function TasksTab({ data, setData, onStartChallenge }) {
 
   return (
     <div className="space-y-8">
-      {/* Warning Banner */}
-      {showWarning && (
-        <WarningBanner onDismiss={() => setWarningDismissed(true)} />
-      )}
-
-      {/* Quote */}
+      {showWarning && <WarningBanner onDismiss={() => setWarningDismissed(true)} />}
       <Quote text={quote.text} author={quote.author} />
-
-      {/* Task List */}
-      <TaskList
-        rules={data.rules}
-        completedIds={completedIds}
-        onToggle={handleToggleTask}
-      />
-
-      {/* All Complete Message */}
+      <TaskList rules={data.rules} completedIds={completedIds} onToggle={handleToggleTask} />
       {todayLog.allComplete && <CompletionMessage />}
-
-      {/* Reflection */}
-      <ReflectionInput
-        value={todayLog.reflection}
-        onChange={handleReflectionChange}
-      />
+      <ReflectionInput value={todayLog.reflection} onChange={handleReflectionChange} />
     </div>
   );
 }
 
-// Sub-components
 function WarningBanner({ onDismiss }) {
   return (
     <div className="bg-amber-950/30 border border-amber-800 rounded-lg p-4 flex items-start gap-3">
@@ -183,19 +162,14 @@ function ReflectionInput({ value, onChange }) {
 function Onboarding({ onStart }) {
   const [startDate, setStartDate] = useState(format(new Date(), "yyyy-MM-dd"));
 
-  const handleSave = (rules) => {
-    onStart(rules, startDate);
-  };
-
   return (
     <div className="space-y-8">
-      {/* Welcome & Explanation */}
       <div className="border border-gray-800 rounded-lg p-4 space-y-4">
         <h2 className="text-white font-medium">Welcome to 75 Smart</h2>
         <p className="text-gray-400 text-sm leading-relaxed">
-          A 75-day mental discipline challenge. Define 3-8 daily rules and complete
-          them every day. Miss one day and you get a warning. Miss two consecutive
-          days and you reset to Day 0.
+          A 75-day mental discipline challenge. Define 3-8 daily rules and complete them every
+          day. Miss one day and you get a warning. Miss two consecutive days and you reset to
+          Day 0.
         </p>
         <div className="flex flex-wrap gap-4 text-xs text-gray-500">
           <span className="flex items-center gap-1">
@@ -210,7 +184,6 @@ function Onboarding({ onStart }) {
         </div>
       </div>
 
-      {/* Start Date */}
       <div>
         <label className="block text-gray-500 text-xs uppercase tracking-wider mb-3">
           Start Date
@@ -226,14 +199,13 @@ function Onboarding({ onStart }) {
         </p>
       </div>
 
-      {/* Rules Editor */}
       <div>
         <label className="block text-gray-500 text-xs uppercase tracking-wider mb-3">
           Your Rules
         </label>
         <RulesEditor
           initialRules={DEFAULT_RULES}
-          onSave={handleSave}
+          onSave={(rules) => onStart(rules, startDate)}
           saveButtonText="Start Challenge"
         />
       </div>

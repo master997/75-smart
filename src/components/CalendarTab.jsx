@@ -191,7 +191,6 @@ function CalendarTab({ data }) {
         </p>
       </div>
 
-      {/* Day Detail Modal */}
       {selectedDay && (
         <DayDetailModal
           day={selectedDay}

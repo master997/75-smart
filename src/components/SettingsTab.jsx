@@ -51,33 +51,28 @@ function SettingsTab({ data, setData }) {
 
   return (
     <div className="space-y-6">
-      {/* Change Start Date */}
       <SettingsCard title="Change Start Date">
         <p className="text-gray-400 text-sm mb-4">
-          Adjust when your 75-day challenge began. This will recalculate your
-          current day and reset your daily logs.
+          Adjust when your 75-day challenge began. This will recalculate your current day and
+          reset your daily logs.
         </p>
         <div className="flex items-center gap-4">
           <input
             type="date"
             value={data.challenge.startDate}
             onChange={handleDateChange}
-            className="flex-1 px-4 py-3 rounded-lg text-sm bg-gray-900 border border-gray-800 text-white focus:ring-0 focus:border-gray-600 scheme-dark"
+            className="flex-1 px-4 py-3 rounded-lg text-sm bg-gray-900 border border-gray-800 text-white focus:ring-0 focus:border-gray-600 [color-scheme:dark]"
           />
           <div className="text-right">
-            <p className="text-white text-lg font-medium">
-              Day {Math.min(currentDay, 75)}
-            </p>
+            <p className="text-white text-lg font-medium">Day {Math.min(currentDay, 75)}</p>
             <p className="text-gray-600 text-xs">of 75</p>
           </div>
         </div>
       </SettingsCard>
 
-      {/* Edit Rules */}
       <SettingsCard title="Edit Rules">
         <p className="text-gray-400 text-sm mb-4">
-          Modify your daily rules. You can choose to keep your progress or reset
-          the challenge.
+          Modify your daily rules. You can choose to keep your progress or reset the challenge.
         </p>
         <button
           onClick={() => setShowEditRules(true)}
@@ -87,11 +82,10 @@ function SettingsTab({ data, setData }) {
         </button>
       </SettingsCard>
 
-      {/* Reset Challenge */}
       <SettingsCard title="Reset Challenge">
         <p className="text-gray-400 text-sm mb-4">
-          Start fresh and pick a new start date. You'll go back to setup to
-          choose when your challenge begins.
+          Start fresh and pick a new start date. You'll go back to setup to choose when your
+          challenge begins.
         </p>
         <button
           onClick={() => setShowResetConfirm(true)}
@@ -101,11 +95,9 @@ function SettingsTab({ data, setData }) {
         </button>
       </SettingsCard>
 
-      {/* Danger Zone */}
       <SettingsCard title="Danger Zone" variant="danger">
         <p className="text-gray-400 text-sm mb-4">
-          Permanently delete all your data and start completely over. This
-          cannot be undone.
+          Permanently delete all your data and start completely over. This cannot be undone.
         </p>
         <button
           onClick={() => setShowClearConfirm(true)}
@@ -115,7 +107,6 @@ function SettingsTab({ data, setData }) {
         </button>
       </SettingsCard>
 
-      {/* Modals */}
       {showDateConfirm && (
         <ConfirmModal
           title="Change Start Date?"
@@ -172,9 +163,7 @@ function SettingsCard({ title, variant = "default", children }) {
 
   return (
     <div className={`border ${style.border} rounded-lg p-4`}>
-      <h3 className={`text-xs ${style.title} uppercase tracking-wider mb-4`}>
-        {title}
-      </h3>
+      <h3 className={`text-xs ${style.title} uppercase tracking-wider mb-4`}>{title}</h3>
       {children}
     </div>
   );
@@ -186,9 +175,7 @@ function EditRulesModal({ rules, onSave, onClose }) {
       <ModalContainer maxWidth="max-w-lg">
         <div className="p-6 border-b border-gray-800">
           <h2 className="text-lg font-medium text-white">Edit Rules</h2>
-          <p className="text-sm text-gray-500 mt-1">
-            Modify your daily rules (3-8 rules)
-          </p>
+          <p className="text-sm text-gray-500 mt-1">Modify your daily rules (3-8 rules)</p>
         </div>
         <div className="p-6">
           <RulesEditor

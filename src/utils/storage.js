@@ -12,22 +12,13 @@ export const DEFAULT_RULES = [
   { id: 6, text: "No Low-Value Dopamine Before 8pm" },
 ];
 
-// Helper to format date consistently
 const formatDate = (date) => {
   if (!date) return format(new Date(), DATE_FORMAT);
   if (typeof date === "string") return date;
   return format(date, DATE_FORMAT);
 };
 
-// Helper to get day log for a specific date
-const getDayLog = (data, date) => {
-  const key = format(date, DATE_FORMAT);
-  return data.dailyLogs[key];
-};
-
-// ============================================
-// LOCAL STORAGE OPERATIONS
-// ============================================
+const getDayLog = (data, date) => data.dailyLogs[format(date, DATE_FORMAT)];
 
 export const loadData = () => {
   try {
@@ -67,20 +58,12 @@ export const isStorageAvailable = () => {
   }
 };
 
-// ============================================
-// DATE UTILITIES
-// ============================================
-
 export const getTodayKey = () => format(new Date(), DATE_FORMAT);
 
 export const calculateCurrentDay = (startDate) => {
   if (!startDate) return 0;
   return differenceInDays(new Date(), parseISO(startDate)) + 1;
 };
-
-// ============================================
-// CHALLENGE OPERATIONS
-// ============================================
 
 export const initializeData = (rules = DEFAULT_RULES, startDate = null, preserveStats = null) => {
   const data = {
@@ -110,14 +93,11 @@ export const checkForReset = (data) => {
 
   const yesterdayLog = getDayLog(data, subDays(today, 1));
   const dayBeforeLog = getDayLog(data, subDays(today, 2));
-
   const bothDaysMissed =
     (!yesterdayLog || !yesterdayLog.allComplete) &&
     (!dayBeforeLog || !dayBeforeLog.allComplete);
 
-  return bothDaysMissed
-    ? { needsReset: true, missedDays: 2 }
-    : { needsReset: false };
+  return bothDaysMissed ? { needsReset: true, missedDays: 2 } : { needsReset: false };
 };
 
 export const checkForWarning = (data) => {
@@ -130,14 +110,12 @@ export const checkForWarning = (data) => {
 
   const yesterdayLog = getDayLog(data, subDays(today, 1));
   const dayBeforeLog = getDayLog(data, subDays(today, 2));
-
   const yesterdayIncomplete = !yesterdayLog || !yesterdayLog.allComplete;
   const dayBeforeComplete = dayBeforeLog?.allComplete === true;
 
   if (yesterdayIncomplete && (currentDay <= 2 || dayBeforeComplete)) {
     return { showWarning: true, missedYesterday: true };
   }
-
   return { showWarning: false };
 };
 
@@ -160,10 +138,7 @@ export const resetChallenge = (data) => {
 export const updateStartDate = (data, newDate) => {
   const newData = {
     ...data,
-    challenge: {
-      ...data.challenge,
-      startDate: formatDate(newDate),
-    },
+    challenge: { ...data.challenge, startDate: formatDate(newDate) },
     dailyLogs: {},
   };
   saveData(newData);
@@ -188,29 +163,23 @@ export const updateRules = (data, newRules) => {
 };
 
 export const updateRulesWithoutReset = (data, newRules) => {
-  const newRuleIds = new Set(newRules.map(r => r.id));
-
-  // Clean up dailyLogs to only keep IDs that exist in new rules
+  const newRuleIds = new Set(newRules.map((r) => r.id));
   const cleanedLogs = {};
   for (const [dateKey, log] of Object.entries(data.dailyLogs || {})) {
-    const filteredCompleted = (log.completed || []).filter(id => newRuleIds.has(id));
+    const filteredCompleted = (log.completed || []).filter((id) => newRuleIds.has(id));
     cleanedLogs[dateKey] = {
       ...log,
       completed: filteredCompleted,
       allComplete: filteredCompleted.length === newRules.length,
     };
   }
-
   const newData = { ...data, rules: newRules, dailyLogs: cleanedLogs };
   saveData(newData);
   return newData;
 };
 
-export const completeChallenge = (data) => {
-  // Increment completion counter and return stats for new challenge
-  return {
-    totalCompletions: (data.challenge.totalCompletions || 0) + 1,
-    longestStreak: Math.max(data.challenge.longestStreak || 0, data.challenge.currentStreak || 0),
-    totalResets: data.challenge.totalResets || 0,
-  };
-};
+export const completeChallenge = (data) => ({
+  totalCompletions: (data.challenge.totalCompletions || 0) + 1,
+  longestStreak: Math.max(data.challenge.longestStreak || 0, data.challenge.currentStreak || 0),
+  totalResets: data.challenge.totalResets || 0,
+});
