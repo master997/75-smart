@@ -39,9 +39,10 @@ export default defineConfig({
   build: {
     rollupOptions: {
       output: {
-        manualChunks: {
-          vendor: ['react', 'react-dom'],
-          datefns: ['date-fns'],
+        manualChunks(id) {
+          if (id.includes('node_modules/react-dom')) return 'react-dom'
+          if (id.includes('node_modules/react/') || id.includes('node_modules/react-is')) return 'react'
+          if (id.includes('node_modules/date-fns')) return 'datefns'
         },
       },
     },
