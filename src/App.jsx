@@ -41,13 +41,20 @@ function App() {
   const { needsReset, missedDays } = checkForReset(data);
   const showVictoryModal = hasEarnedVictory(data) && !isVictoryCounted(data);
 
-  // Phones keep the app open for days, so notice when the date changes
+  // Phones keep the app open for days, so notice when the date changes, and when
+  // another tab has saved newer data
   useEffect(() => {
+    const sync = () => {
+      refreshToday();
+      setData(loadData());
+    };
     const timer = setInterval(refreshToday, 10_000);
-    document.addEventListener("visibilitychange", refreshToday);
+    document.addEventListener("visibilitychange", sync);
+    window.addEventListener("storage", sync);
     return () => {
       clearInterval(timer);
-      document.removeEventListener("visibilitychange", refreshToday);
+      document.removeEventListener("visibilitychange", sync);
+      window.removeEventListener("storage", sync);
     };
   }, []);
 
