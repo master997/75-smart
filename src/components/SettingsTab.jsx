@@ -4,6 +4,7 @@ import {
   updateRulesWithoutReset,
   updateRules,
   clearAllData,
+  returnToSetup,
   calculateCurrentDay,
 } from "../utils/storage";
 import { ConfirmModal, ModalOverlay, ModalContainer } from "./ui/Modal";
@@ -30,8 +31,13 @@ function SettingsTab({ data, setData }) {
   };
 
   const handleResetChallenge = () => {
-    clearAllData();
-    setData(null);
+    const { challenge } = data;
+    setData(
+      returnToSetup({
+        ...data,
+        challenge: { ...challenge, totalResets: challenge.totalResets + 1 },
+      })
+    );
     setShowResetConfirm(false);
   };
 
