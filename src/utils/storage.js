@@ -40,7 +40,7 @@ const getDayLog = (data, date) => {
 export const loadData = () => {
   try {
     const stored = localStorage.getItem(STORAGE_KEY);
-    return stored ? migrateVictory(JSON.parse(stored)) : null;
+    return stored ? migrateVictory(migrateLogs(JSON.parse(stored))) : null;
   } catch {
     return null;
   }
@@ -189,6 +189,36 @@ const migrateVictory = (data) => {
   if (data?.victoryShown !== true) return data;
   const unflagged = { ...data, victoryShown: null };
   return hasEarnedVictory(unflagged) ? countVictory(unflagged) : unflagged;
+};
+
+// Older versions added 1 to currentStreak for every completed day. If the logs
+// show fewer complete days than that, a later edit damaged them: either adding a
+// rule marked past days incomplete, or changing the start date cleared the logs.
+const migrateLogs = (data) => {
+  const { startDate, trackedFrom, currentStreak } = data?.challenge || {};
+  if (!startDate || trackedFrom) return data;
+
+  const countComplete = (logs) => Object.values(logs).filter((log) => log.allComplete).length;
+  if (countComplete(data.dailyLogs) >= currentStreak) return data;
+
+  // An added rule's id is the time it was added; template rules have ids 1-6
+  const existedOn = (dateKey) => (rule) =>
+    format(new Date(rule.id), DATE_FORMAT) <= dateKey;
+  const repaired = {};
+  for (const [dateKey, log] of Object.entries(data.dailyLogs)) {
+    const rules = data.rules.filter(existedOn(dateKey));
+    const wasComplete = rules.length > 0 && rules.every((r) => log.completed.includes(r.id));
+    repaired[dateKey] = wasComplete && !log.allComplete ? { ...log, rules, allComplete: true } : log;
+  }
+
+  return {
+    ...data,
+    challenge: {
+      ...data.challenge,
+      trackedFrom: Object.keys(data.dailyLogs).sort()[0] || getTodayKey(),
+    },
+    dailyLogs: countComplete(repaired) <= currentStreak ? repaired : data.dailyLogs,
+  };
 };
 
 // Only meaningful for days that are over
