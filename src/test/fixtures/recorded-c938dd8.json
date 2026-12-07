@@ -1,0 +1,4605 @@
+{
+ "add a rule, keep progress": [
+  {
+   "action": "start",
+   "date": "2026-03-20",
+   "header": "75 Smart PROGRESS VECTOR 0% 1/ 75 days 0streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 0,
+     "longestStreak": 0,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {}
+   }
+  },
+  {
+   "action": "complete day 1",
+   "date": "2026-03-20",
+   "header": "75 Smart PROGRESS VECTOR 100% 1/ 75 days 1streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 1,
+     "longestStreak": 1,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "complete day 2",
+   "date": "2026-03-21",
+   "header": "75 Smart PROGRESS VECTOR 100% 2/ 75 days 2streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 2,
+     "longestStreak": 2,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-21": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "complete day 3",
+   "date": "2026-03-22",
+   "header": "75 Smart PROGRESS VECTOR 100% 3/ 75 days 3streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 3,
+     "longestStreak": 3,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-21": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-22": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "complete day 4",
+   "date": "2026-03-23",
+   "header": "75 Smart PROGRESS VECTOR 100% 4/ 75 days 4streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 4,
+     "longestStreak": 4,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-21": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-22": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-23": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "complete day 5",
+   "date": "2026-03-24",
+   "header": "75 Smart PROGRESS VECTOR 100% 5/ 75 days 5streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 5,
+     "longestStreak": 5,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-21": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-22": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-23": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-24": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "complete day 6",
+   "date": "2026-03-25",
+   "header": "75 Smart PROGRESS VECTOR 100% 6/ 75 days 6streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 6,
+     "longestStreak": 6,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-21": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-22": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-23": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-24": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-25": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "complete day 7",
+   "date": "2026-03-26",
+   "header": "75 Smart PROGRESS VECTOR 100% 7/ 75 days 7streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 7,
+     "longestStreak": 7,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-21": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-22": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-23": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-24": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-25": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-26": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "complete day 8",
+   "date": "2026-03-27",
+   "header": "75 Smart PROGRESS VECTOR 100% 8/ 75 days 8streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 8,
+     "longestStreak": 8,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-21": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-22": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-23": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-24": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-25": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-26": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-27": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "complete day 9",
+   "date": "2026-03-28",
+   "header": "75 Smart PROGRESS VECTOR 100% 9/ 75 days 9streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 9,
+     "longestStreak": 9,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-21": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-22": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-23": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-24": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-25": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-26": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-27": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-28": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "complete day 10",
+   "date": "2026-03-29",
+   "header": "75 Smart PROGRESS VECTOR 100% 10/ 75 days 10streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 10,
+     "longestStreak": 10,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-21": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-22": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-23": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-24": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-25": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-26": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-27": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-28": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-29": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "add a 7th rule, keep progress",
+   "date": "2026-03-29",
+   "header": "75 Smart PROGRESS VECTOR 86% 10/ 75 days 10streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     },
+     {
+      "id": 1774814401143,
+      "text": "Stretch"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 10,
+     "longestStreak": 10,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": false,
+      "reflection": ""
+     },
+     "2026-03-21": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": false,
+      "reflection": ""
+     },
+     "2026-03-22": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": false,
+      "reflection": ""
+     },
+     "2026-03-23": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": false,
+      "reflection": ""
+     },
+     "2026-03-24": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": false,
+      "reflection": ""
+     },
+     "2026-03-25": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": false,
+      "reflection": ""
+     },
+     "2026-03-26": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": false,
+      "reflection": ""
+     },
+     "2026-03-27": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": false,
+      "reflection": ""
+     },
+     "2026-03-28": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": false,
+      "reflection": ""
+     },
+     "2026-03-29": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": false,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "open next day",
+   "date": "2026-03-30",
+   "header": "75 Smart PROGRESS VECTOR 0% 11/ 75 days 10streak",
+   "resetShown": true,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     },
+     {
+      "id": 1774814401143,
+      "text": "Stretch"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 10,
+     "longestStreak": 10,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": false,
+      "reflection": ""
+     },
+     "2026-03-21": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": false,
+      "reflection": ""
+     },
+     "2026-03-22": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": false,
+      "reflection": ""
+     },
+     "2026-03-23": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": false,
+      "reflection": ""
+     },
+     "2026-03-24": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": false,
+      "reflection": ""
+     },
+     "2026-03-25": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": false,
+      "reflection": ""
+     },
+     "2026-03-26": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": false,
+      "reflection": ""
+     },
+     "2026-03-27": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": false,
+      "reflection": ""
+     },
+     "2026-03-28": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": false,
+      "reflection": ""
+     },
+     "2026-03-29": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": false,
+      "reflection": ""
+     }
+    }
+   }
+  }
+ ],
+ "move the start date back": [
+  {
+   "action": "start",
+   "date": "2026-03-20",
+   "header": "75 Smart PROGRESS VECTOR 0% 1/ 75 days 0streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 0,
+     "longestStreak": 0,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {}
+   }
+  },
+  {
+   "action": "complete day 1",
+   "date": "2026-03-20",
+   "header": "75 Smart PROGRESS VECTOR 100% 1/ 75 days 1streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 1,
+     "longestStreak": 1,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "complete day 2",
+   "date": "2026-03-21",
+   "header": "75 Smart PROGRESS VECTOR 100% 2/ 75 days 2streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 2,
+     "longestStreak": 2,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-21": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "complete day 3",
+   "date": "2026-03-22",
+   "header": "75 Smart PROGRESS VECTOR 100% 3/ 75 days 3streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 3,
+     "longestStreak": 3,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-21": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-22": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "complete day 4",
+   "date": "2026-03-23",
+   "header": "75 Smart PROGRESS VECTOR 100% 4/ 75 days 4streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 4,
+     "longestStreak": 4,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-21": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-22": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-23": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "complete day 5",
+   "date": "2026-03-24",
+   "header": "75 Smart PROGRESS VECTOR 100% 5/ 75 days 5streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 5,
+     "longestStreak": 5,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-21": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-22": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-23": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-24": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "complete day 6",
+   "date": "2026-03-25",
+   "header": "75 Smart PROGRESS VECTOR 100% 6/ 75 days 6streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 6,
+     "longestStreak": 6,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-21": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-22": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-23": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-24": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-25": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "complete day 7",
+   "date": "2026-03-26",
+   "header": "75 Smart PROGRESS VECTOR 100% 7/ 75 days 7streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 7,
+     "longestStreak": 7,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-21": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-22": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-23": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-24": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-25": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-26": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "complete day 8",
+   "date": "2026-03-27",
+   "header": "75 Smart PROGRESS VECTOR 100% 8/ 75 days 8streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 8,
+     "longestStreak": 8,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-21": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-22": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-23": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-24": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-25": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-26": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-27": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "complete day 9",
+   "date": "2026-03-28",
+   "header": "75 Smart PROGRESS VECTOR 100% 9/ 75 days 9streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 9,
+     "longestStreak": 9,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-21": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-22": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-23": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-24": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-25": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-26": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-27": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-28": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "complete day 10",
+   "date": "2026-03-29",
+   "header": "75 Smart PROGRESS VECTOR 100% 10/ 75 days 10streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 10,
+     "longestStreak": 10,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-21": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-22": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-23": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-24": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-25": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-26": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-27": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-28": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-29": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "move start back 5 days",
+   "date": "2026-03-29",
+   "header": "75 Smart PROGRESS VECTOR 0% 15/ 75 days 10streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-15",
+     "currentDay": 1,
+     "currentStreak": 10,
+     "longestStreak": 10,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {}
+   }
+  },
+  {
+   "action": "reload",
+   "date": "2026-03-29",
+   "header": "75 Smart PROGRESS VECTOR 0% 15/ 75 days 10streak",
+   "resetShown": true,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-15",
+     "currentDay": 1,
+     "currentStreak": 10,
+     "longestStreak": 10,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {}
+   }
+  }
+ ],
+ "one missed day": [
+  {
+   "action": "start",
+   "date": "2026-03-20",
+   "header": "75 Smart PROGRESS VECTOR 0% 1/ 75 days 0streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 0,
+     "longestStreak": 0,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {}
+   }
+  },
+  {
+   "action": "complete day 1",
+   "date": "2026-03-20",
+   "header": "75 Smart PROGRESS VECTOR 100% 1/ 75 days 1streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 1,
+     "longestStreak": 1,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "complete day 2",
+   "date": "2026-03-21",
+   "header": "75 Smart PROGRESS VECTOR 100% 2/ 75 days 2streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 2,
+     "longestStreak": 2,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-21": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "complete day 3",
+   "date": "2026-03-22",
+   "header": "75 Smart PROGRESS VECTOR 100% 3/ 75 days 3streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 3,
+     "longestStreak": 3,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-21": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-22": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "complete day 4",
+   "date": "2026-03-23",
+   "header": "75 Smart PROGRESS VECTOR 100% 4/ 75 days 4streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 4,
+     "longestStreak": 4,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-21": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-22": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-23": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "complete day 5",
+   "date": "2026-03-24",
+   "header": "75 Smart PROGRESS VECTOR 100% 5/ 75 days 5streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 5,
+     "longestStreak": 5,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-21": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-22": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-23": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-24": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "complete day 6",
+   "date": "2026-03-25",
+   "header": "75 Smart PROGRESS VECTOR 100% 6/ 75 days 6streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 6,
+     "longestStreak": 6,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-21": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-22": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-23": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-24": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-25": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "complete day 7",
+   "date": "2026-03-26",
+   "header": "75 Smart PROGRESS VECTOR 100% 7/ 75 days 7streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 7,
+     "longestStreak": 7,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-21": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-22": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-23": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-24": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-25": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-26": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "complete day 8",
+   "date": "2026-03-27",
+   "header": "75 Smart PROGRESS VECTOR 100% 8/ 75 days 8streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 8,
+     "longestStreak": 8,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-21": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-22": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-23": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-24": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-25": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-26": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-27": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "complete day 9",
+   "date": "2026-03-28",
+   "header": "75 Smart PROGRESS VECTOR 100% 9/ 75 days 9streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 9,
+     "longestStreak": 9,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-21": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-22": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-23": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-24": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-25": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-26": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-27": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-28": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "complete day 10",
+   "date": "2026-03-29",
+   "header": "75 Smart PROGRESS VECTOR 100% 10/ 75 days 10streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 10,
+     "longestStreak": 10,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-21": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-22": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-23": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-24": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-25": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-26": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-27": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-28": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-29": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "open after missing day 11",
+   "date": "2026-03-31",
+   "header": "75 Smart PROGRESS VECTOR 0% 12/ 75 days 10streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 10,
+     "longestStreak": 10,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-21": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-22": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-23": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-24": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-25": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-26": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-27": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-28": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-29": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "complete day 12",
+   "date": "2026-03-31",
+   "header": "75 Smart PROGRESS VECTOR 100% 12/ 75 days 11streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 11,
+     "longestStreak": 11,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-21": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-22": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-23": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-24": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-25": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-26": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-27": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-28": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-29": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-31": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  }
+ ],
+ "day 75 reached by date only": [
+  {
+   "action": "start",
+   "date": "2026-03-20",
+   "header": "75 Smart PROGRESS VECTOR 0% 1/ 75 days 0streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 0,
+     "longestStreak": 0,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {}
+   }
+  },
+  {
+   "action": "open on day 75, nothing ever ticked",
+   "date": "2026-06-02",
+   "header": "75 Smart PROGRESS VECTOR 0% 75/ 75 days 0streak",
+   "resetShown": true,
+   "victoryShown": true,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-20",
+     "currentDay": 1,
+     "currentStreak": 0,
+     "longestStreak": 0,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {}
+   }
+  }
+ ],
+ "future start date": [
+  {
+   "action": "start 5 days ahead",
+   "date": "2026-03-20",
+   "header": "75 Smart PROGRESS VECTOR 0% -3/ 75 days 0streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-03-25",
+     "currentDay": 1,
+     "currentStreak": 0,
+     "longestStreak": 0,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {}
+   }
+  }
+ ],
+ "won, then maybe later": [
+  {
+   "action": "complete day 74",
+   "date": "2026-03-20",
+   "header": "75 Smart PROGRESS VECTOR 100% 74/ 75 days 1streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-01-06",
+     "currentDay": 1,
+     "currentStreak": 1,
+     "longestStreak": 1,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "open on day 75",
+   "date": "2026-03-21",
+   "header": "75 Smart PROGRESS VECTOR 0% 75/ 75 days 1streak",
+   "resetShown": false,
+   "victoryShown": true,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-01-06",
+     "currentDay": 1,
+     "currentStreak": 1,
+     "longestStreak": 1,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    }
+   }
+  },
+  {
+   "action": "maybe later, then complete day 75",
+   "date": "2026-03-21",
+   "header": "75 Smart PROGRESS VECTOR 100% 75/ 75 days 2streak",
+   "resetShown": false,
+   "victoryShown": false,
+   "stored": {
+    "rules": [
+     {
+      "id": 1,
+      "text": "Deep Learning Session 1 (30-45 min)"
+     },
+     {
+      "id": 2,
+      "text": "Deep Learning Session 2 (30-45 min)"
+     },
+     {
+      "id": 3,
+      "text": "15 min Meta-Learning"
+     },
+     {
+      "id": 4,
+      "text": "Create 1 Intellectual Output"
+     },
+     {
+      "id": 5,
+      "text": "Read 10 Pages Non-Fiction"
+     },
+     {
+      "id": 6,
+      "text": "No Low-Value Dopamine Before 8pm"
+     }
+    ],
+    "challenge": {
+     "startDate": "2026-01-06",
+     "currentDay": 1,
+     "currentStreak": 2,
+     "longestStreak": 2,
+     "totalResets": 0,
+     "totalCompletions": 0,
+     "failureFund": 0
+    },
+    "dailyLogs": {
+     "2026-03-20": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     },
+     "2026-03-21": {
+      "completed": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "allComplete": true,
+      "reflection": ""
+     }
+    },
+    "victoryShown": true
+   }
+  }
+ ]
+}
