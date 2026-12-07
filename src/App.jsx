@@ -35,6 +35,7 @@ function App() {
   const [storageError] = useState(() => !isStorageAvailable());
   const [activeTab, setActiveTab] = useState("tasks");
   const [savedData, setData] = useState(loadData);
+  const [saveFailed, setSaveFailed] = useState(false);
   const [today, setToday] = useState(getTodayKey);
   const refreshToday = () => setToday(getTodayKey());
   const data = withCurrentNumbers(savedData);
@@ -46,7 +47,8 @@ function App() {
   useEffect(() => {
     const sync = () => {
       refreshToday();
-      setData(loadData());
+      // After a failed save, the only copy of the latest change is on screen
+      if (!saveFailed) setData(loadData());
     };
     const timer = setInterval(refreshToday, 10_000);
     document.addEventListener("visibilitychange", sync);
@@ -56,11 +58,11 @@ function App() {
       document.removeEventListener("visibilitychange", sync);
       window.removeEventListener("storage", sync);
     };
-  }, []);
+  }, [saveFailed]);
 
   const handleSetData = (newData) => {
     setData(newData);
-    saveData(newData);
+    setSaveFailed(!saveData(newData));
   };
 
   const handleStartChallenge = (rules, startDate) => {
@@ -102,6 +104,13 @@ function App() {
           activeTab={activeTab}
           onTabChange={setActiveTab}
         />
+      )}
+
+      {saveFailed && (
+        <p role="alert" className="max-w-lg mx-auto px-4 pt-4 text-red-400 text-sm">
+          Your last change was not saved. Keep this page open, free some storage
+          on this device, then make any change to try again.
+        </p>
       )}
 
       <main className="max-w-lg mx-auto px-4 py-8">
