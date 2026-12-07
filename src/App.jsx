@@ -1,4 +1,4 @@
-import { useState, lazy, Suspense } from "react";
+import { useEffect, useState, lazy, Suspense } from "react";
 import {
   loadData,
   saveData,
@@ -35,9 +35,21 @@ function App() {
   const [storageError] = useState(() => !isStorageAvailable());
   const [activeTab, setActiveTab] = useState("tasks");
   const [savedData, setData] = useState(loadData);
+  const [today, setToday] = useState(getTodayKey);
+  const refreshToday = () => setToday(getTodayKey());
   const data = withCurrentNumbers(savedData);
   const { needsReset, missedDays } = checkForReset(data);
   const showVictoryModal = hasEarnedVictory(data) && !isVictoryCounted(data);
+
+  // Phones keep the app open for days, so notice when the date changes
+  useEffect(() => {
+    const timer = setInterval(refreshToday, 10_000);
+    document.addEventListener("visibilitychange", refreshToday);
+    return () => {
+      clearInterval(timer);
+      document.removeEventListener("visibilitychange", refreshToday);
+    };
+  }, []);
 
   const handleSetData = (newData) => {
     setData(newData);
@@ -97,6 +109,8 @@ function App() {
             activeTab={activeTab}
             data={data}
             setData={handleSetData}
+            today={today}
+            onDayChange={refreshToday}
           />
         )}
       </main>
@@ -219,11 +233,11 @@ function TabNavigation({ tabs, activeTab, onTabChange }) {
   );
 }
 
-function TabContent({ activeTab, data, setData }) {
+function TabContent({ activeTab, data, setData, today, onDayChange }) {
   let content;
   switch (activeTab) {
     case "tasks":
-      content = <TasksTab data={data} setData={setData} />;
+      content = <TasksTab key={today} data={data} setData={setData} onDayChange={onDayChange} />;
       break;
     case "calendar":
       content = <CalendarTab data={data} />;

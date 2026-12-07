@@ -4,7 +4,7 @@ import { saveData, getTodayKey, DEFAULT_RULES, checkForWarning, setTodayComplete
 import { RulesEditor } from "./ui/RulesEditor";
 import quotes from "../../quotes.json";
 
-function TasksTab({ data, setData, onStartChallenge }) {
+function TasksTab({ data, setData, onStartChallenge, onDayChange }) {
   const [quote] = useState(() => quotes[Math.floor(Math.random() * quotes.length)]);
   const [warningDismissed, setWarningDismissed] = useState(false);
 
@@ -19,7 +19,15 @@ function TasksTab({ data, setData, onStartChallenge }) {
   const warningCheck = checkForWarning(data);
   const showWarning = warningCheck.showWarning && !warningDismissed;
 
+  // After midnight the screen may still show yesterday: move on, don't edit it
+  const isStale = () => {
+    if (getTodayKey() === todayKey) return false;
+    onDayChange();
+    return true;
+  };
+
   const handleToggleTask = (ruleId) => {
+    if (isStale()) return;
     const newCompleted = completedIds.includes(ruleId)
       ? completedIds.filter((id) => id !== ruleId)
       : [...completedIds, ruleId];
@@ -30,6 +38,7 @@ function TasksTab({ data, setData, onStartChallenge }) {
   };
 
   const handleReflectionChange = (e) => {
+    if (isStale()) return;
     const newData = {
       ...data,
       dailyLogs: {
