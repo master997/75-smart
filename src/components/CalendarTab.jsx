@@ -239,7 +239,7 @@ function DayDetailModal({ day, data, onClose }) {
         {dayLog ? (
           <div className="space-y-4">
             <div className="space-y-2">
-              {data.rules.map((rule, index) => {
+              {(dayLog.rules || data.rules).map((rule, index) => {
                 const isCompleted = dayLog.completed.includes(rule.id);
                 return (
                   <div

@@ -7,10 +7,12 @@ function StatsTab({ data }) {
 
   // Calculate per-rule completion stats
   const ruleStats = data.rules.map((rule) => {
-    const completedCount = Object.values(data.dailyLogs).filter(
-      (log) => log.completed.includes(rule.id)
-    ).length
-    const percentage = totalDaysLogged > 0 ? Math.round((completedCount / totalDaysLogged) * 100) : 0
+    // Only count days on which this rule existed
+    const logs = Object.values(data.dailyLogs).filter(
+      (log) => !log.rules || log.rules.some((r) => r.id === rule.id)
+    )
+    const completedCount = logs.filter((log) => log.completed.includes(rule.id)).length
+    const percentage = logs.length > 0 ? Math.round((completedCount / logs.length) * 100) : 0
     return { ...rule, completedCount, percentage }
   })
 

@@ -188,20 +188,23 @@ export const updateRules = (data, newRules) => {
 };
 
 export const updateRulesWithoutReset = (data, newRules) => {
-  const newRuleIds = new Set(newRules.map(r => r.id));
+  const today = getTodayKey();
 
-  // Clean up dailyLogs to only keep IDs that exist in new rules
-  const cleanedLogs = {};
-  for (const [dateKey, log] of Object.entries(data.dailyLogs || {})) {
-    const filteredCompleted = (log.completed || []).filter(id => newRuleIds.has(id));
-    cleanedLogs[dateKey] = {
-      ...log,
-      completed: filteredCompleted,
-      allComplete: filteredCompleted.length === newRules.length,
-    };
+  // Past days keep their result and remember the rules they were judged by
+  const dailyLogs = {};
+  for (const [dateKey, log] of Object.entries(data.dailyLogs)) {
+    dailyLogs[dateKey] =
+      dateKey === today || log.rules ? log : { ...log, rules: data.rules };
   }
 
-  const newData = { ...data, rules: newRules, dailyLogs: cleanedLogs };
+  // Today is still open, so it is judged by the new rules
+  const todayLog = dailyLogs[today];
+  if (todayLog) {
+    const completed = todayLog.completed.filter((id) => newRules.some((r) => r.id === id));
+    dailyLogs[today] = { ...todayLog, completed, allComplete: completed.length === newRules.length };
+  }
+
+  const newData = { ...data, rules: newRules, dailyLogs };
   saveData(newData);
   return newData;
 };
