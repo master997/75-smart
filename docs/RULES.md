@@ -5,7 +5,7 @@ disagreed, Mohammed chose on 2026-12-07; both sides are quoted below.
 
 | # | Rule |
 |---|------|
-| R1 | **Saved at once.** Every tick and every reflection keystroke is in localStorage immediately and survives a reload. If a save fails, the app says so. |
+| R1 | **Saved at once.** Every tick and every reflection keystroke is in localStorage immediately and survives a reload. If a save fails, the app says so and does not show the change as made. |
 | R2 | **Complete day** = every rule in force on that day was ticked. |
 | R3 | **The past is fixed.** "Keep progress" edits never change a past day. Only today is re-judged against the new list. |
 | R4 | **Day number** = calendar days since the start date, plus 1. Never negative; 0 before the start date. Shown as at most 75. |
@@ -18,7 +18,7 @@ disagreed, Mohammed chose on 2026-12-07; both sides are quoted below.
 | R11 | **Nothing is thrown away** except by "Clear All Data". Anything that clears the daily logs moves them to `archive` in the saved data, which Export includes. |
 | R12 | **"Reset Challenge" and "Start New Challenge"** keep the longest streak, completions, total resets and the user's own rules, even if the page is refreshed during setup. Reset Challenge adds 1 to total resets. |
 | R13 | **What is on screen is today.** An app left open past midnight, or open in two tabs, never writes to the wrong day or overwrites newer data. |
-| R14 | **Old saved data still loads** without losing a log. |
+| R14 | **Old saved data still loads** without losing a log. Data that can't be read is reported and never overwritten. |
 
 ## Where the sources disagreed
 

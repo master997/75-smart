@@ -6,35 +6,34 @@ Personal habit accountability web app. Users create 3-8 custom rules for a 75-da
 
 ## Tech Stack
 
-- React 18 + Vite (fast dev server)
+- React 19 + Vite, strict TypeScript
 - Tailwind CSS (utility-first styling)
 - localStorage only (no backend, no auth)
-- date-fns for date handling
+- date-fns for date handling, valibot to check saved data
 - Deploy to Vercel (static hosting)
 
 ## Architecture Decisions
 
 ### Data Storage
 
-All data in single localStorage key: "75smartrules"
+All data is in one localStorage key, "75smartrules". localStorage and the clock are the only state:
+the day, streak, reset and victory are worked out from the daily logs and never stored.
+The schema in `src/challenge.ts` is also the type:
 
-```javascript
-{
-  rules: [{id: number, text: string}],
-  challenge: {startDate, currentDay, currentStreak, longestStreak, totalResets, failureFund},
-  dailyLogs: {
-    "2026-01-15": {completed: [ruleIds], allComplete: boolean, reflection: string}
-  }
-}
+```typescript
+type Data =
+  | { phase: "setup"; rules; challenge: Stats; archive }
+  | { phase: "running" | "won"; rules; challenge: Stats & { startDate; trackedFrom }; dailyLogs; archive };
+// Stats: longestStreak (of earlier attempts), totalResets, totalCompletions
+// dailyLogs["2026-01-15"]: { completed: ruleIds, allComplete, reflection, rules } - the rules of that day
+// archive: the logs of earlier attempts
 ```
+
+`upgrade()` converts what the app saved before this schema. Never remove it: users' data is only on their phones.
 
 ### UI Layout
 
-3-tab system (NOT routes, just state):
-
-- Tasks tab (default) - daily check-in
-- Calendar tab - monthly view (not heatmap)
-- Stats tab - analytics breakdown
+Tabs are state, NOT routes: Tasks (default), Calendar (monthly view, not a heatmap), Stats, About, Settings.
 
 Top tabs (web style), NOT bottom tabs.
 
@@ -42,10 +41,8 @@ Top tabs (web style), NOT bottom tabs.
 
 IMPORTANT: No "Save" button exists. Every checkbox onChange immediately:
 
-1. Updates React state
-2. Saves to localStorage
-3. Recalculates streak
-4. Checks for 2-day failure
+1. Saves to localStorage, which the screen is drawn from
+2. Shows the new streak, warning, reset or victory
 
 This is critical - users expect instant persistence.
 
@@ -65,25 +62,17 @@ The full list of rules that must always hold is in docs/RULES.md.
 Users can edit rules anytime and choose to keep progress or reset to Day 1.
 Keeping progress never changes past days; only today is judged by the new rules.
 
-## Component Structure
+## Code Structure
 
 ```
-App.jsx (manages tab state, loads/saves localStorage)
-├── Header (day counter, streak display)
-├── TabNavigation (switches between 3 tabs)
-├── TasksTab
-│   ├── QuoteDisplay (random from quotes.json)
-│   ├── TaskChecklist (maps over rules)
-│   ├── EditRulesModal (with reset warning)
-│   └── ReflectionForm (optional textarea)
-├── CalendarTab
-│   ├── MonthSelector (← Jan 2026 →)
-│   ├── CalendarGrid (traditional monthly)
-│   └── DayDetailModal (click day → see tasks)
-└── StatsTab
-    ├── StatsCards (current day, streak, resets)
-    ├── TaskBreakdown (per-rule completion %)
-    └── ExportButton (download JSON)
+src/challenge.ts   types, schema and every rule; status() alone decides warning, reset or victory
+src/storage.ts     reads and saves localStorage, follows the clock
+src/App.tsx        header, tabs, pop-ups
+src/Setup.tsx, Tasks.tsx, Calendar.tsx, Stats.tsx, About.tsx, Settings.tsx   one screen each
+src/RulesForm.tsx  the rule editor, used in Setup and Settings
+src/ui.tsx         shared building blocks
+src/regressions/   one file per bug that was fixed; src/test/driver.tsx drives the app through the screen
+e2e/               Playwright, real taps in Chromium and WebKit
 ```
 
 ## Default Rules (Template)
@@ -99,16 +88,6 @@ These appear in onboarding as suggested template.
 
 ## Key Development Notes
 
-### localStorage Utilities
-
-Create `src/utils/storage.js` with:
-
-- `loadData()` - loads from localStorage, returns default structure if empty
-- `saveData(data)` - saves entire state object
-- `initializeData(rules, startDate)` - creates new challenge
-
-Why separate utilities: We'll reuse these across components.
-
 ### Date Handling
 
 Use date-fns for all date operations. Format: "YYYY-MM-DD" for consistency.
@@ -121,9 +100,8 @@ Ensure checkboxes are large enough for thumb taps (min 44px touch target).
 
 ### Quote System
 
-Load quotes.json once on app mount, store in state.
-Pick random quote on each visit (Math.random(), not day-based).
-~50-100 motivational quotes about habits/discipline/learning.
+Pick a random quote from quotes.json on each visit (Math.random(), not day-based).
+Every quote needs a primary source and a link. See docs/QUOTES.md.
 
 ### Error Handling
 
@@ -131,40 +109,6 @@ If localStorage is blocked (private browsing), show error banner:
 "This app requires localStorage. Please use regular browsing mode."
 
 Don't let app crash silently.
-
-## Build Phases
-
-### Phase 1: Core (DO THIS FIRST)
-
-- Vite + React + Tailwind setup
-- localStorage utilities
-- Basic 3-tab layout with state switching
-- TasksTab with checkboxes
-- Auto-save on checkbox change
-- Streak calculation logic
-
-### Phase 2: Features
-
-- Onboarding flow (first visit)
-- Edit rules modal
-- Quote display
-- 2-day reset detection + modal
-- Reflection textarea
-
-### Phase 3: Calendar & Stats
-
-- Calendar component (monthly grid)
-- Day detail modal
-- Stats calculations
-- Task breakdown percentages
-- Export JSON feature
-
-### Phase 4: Polish
-
-- Responsive design
-- Animations (subtle)
-- Victory screen (Day 75)
-- PWA setup (manifest.json)
 
 ## Common Pitfalls to Avoid
 
@@ -174,22 +118,16 @@ Don't let app crash silently.
 - Don't use complex state management (useState is enough)
 - Don't fetch external data (everything is local)
 
-## Development Commands
+## Commands
 
 ```bash
-npm create vite@latest . -- --template react
-npm install
-npm install -D tailwindcss postcss autoprefixer
-npx tailwindcss init -p
-npm install date-fns
 npm run dev
+npm run lint && npx knip && npx vitest run && npm run build
+npm run test:e2e       # Playwright
+npm run prove          # the regression tests must fail on c938dd8
+npm run test:mutation  # Stryker, about 5 minutes
 ```
 
-## Testing Strategy
+## Fixing a Bug
 
-Test streak logic manually:
-
-1. Complete all tasks → verify streak increments
-2. Miss 1 day → verify continues
-3. Miss 2 consecutive days → verify reset modal appears
-4. Edit rules → verify "keep progress" leaves past days alone and "reset" goes to Day 1
+Commit a failing test first (`regression(...)` if it also fails on c938dd8), then the smallest fix.

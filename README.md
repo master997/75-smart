@@ -23,7 +23,17 @@ npm run dev
 
 # Build for production
 npm run build
+
+# Check
+npm run lint
+npm test
+npm run test:e2e       # Chromium and WebKit at phone size
+npm run prove          # the regression tests fail on the old version, c938dd8
+npm run test:mutation  # Stryker plants bugs and checks that the tests notice
 ```
+
+What the app must always do is in [docs/RULES.md](docs/RULES.md). Where the quotes come from is in
+[docs/QUOTES.md](docs/QUOTES.md).
 
 ## How It Works
 
@@ -35,10 +45,12 @@ npm run build
 
 ## Tech Stack
 
-- React 18
+- React 19
+- TypeScript (strict)
 - Vite
 - Tailwind CSS
 - date-fns
+- valibot (checks saved data)
 - localStorage for persistence
 
 ## Deployment
