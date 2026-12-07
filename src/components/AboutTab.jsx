@@ -17,20 +17,21 @@ function AboutTab() {
             You define 3-8 personal rules. Every single one must be completed
             each day for the day to count.
           </Rule>
-          <Rule number="2" title="75 consecutive days">
-            The challenge runs for 75 days. Build momentum through consistency.
+          <Rule number="2" title="75 days">
+            Complete day 75 without a reset to win. A single missed day breaks
+            your streak, but not the challenge.
           </Rule>
           <Rule number="3" title="Miss 1 day = Warning">
             Life happens. Miss one day and you get a warning, but you can
             continue the next day.
           </Rule>
           <Rule number="4" title="Miss 2 days = Reset">
-            Miss two consecutive days and your challenge resets to Day 0.
+            Miss two consecutive days and your challenge resets to Day 1.
             This creates real accountability.
           </Rule>
-          <Rule number="5" title="Edit rules = Reset">
-            You can change your rules anytime, but doing so resets your
-            progress. Commit to your choices.
+          <Rule number="5" title="Edit rules = Your choice">
+            You can change your rules anytime and keep your progress or reset.
+            Past days are never re-judged; the new rules count from today.
           </Rule>
         </div>
       </Section>

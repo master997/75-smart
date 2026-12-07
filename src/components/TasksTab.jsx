@@ -95,7 +95,7 @@ function WarningBanner({ onDismiss }) {
       <div className="flex-1">
         <p className="text-amber-200 text-sm font-medium">You missed yesterday</p>
         <p className="text-amber-400/80 text-xs mt-1">
-          Miss another day and your challenge resets to Day 0.
+          Miss another day and your challenge resets to Day 1.
         </p>
       </div>
       <button
@@ -195,7 +195,7 @@ function Onboarding({ rules, onStart }) {
         <p className="text-gray-400 text-sm leading-relaxed">
           A 75-day mental discipline challenge. Define 3-8 daily rules and complete
           them every day. Miss one day and you get a warning. Miss two consecutive
-          days and you reset to Day 0.
+          days and you reset to Day 1.
         </p>
         <div className="flex flex-wrap gap-4 text-xs text-gray-500">
           <span className="flex items-center gap-1">

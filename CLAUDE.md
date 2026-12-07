@@ -53,15 +53,17 @@ This is critical - users expect instant persistence.
 
 - Complete day = ALL rules checked
 - Incomplete day = any rule unchecked
-- Miss 1 day → continue (no penalty)
-- Miss 2 consecutive days → RESET to Day 0 (show modal)
+- Miss 1 day → streak breaks, challenge continues (warning)
+- Miss 2 consecutive days → RESET to Day 1 (show modal)
 
 Why: This creates accountability without being too punishing.
 
+The full list of rules that must always hold is in docs/RULES.md.
+
 ### Edit Rules Behavior
 
-Users can edit rules anytime BUT it resets challenge to Day 0.
-Why: Allows flexibility but maintains commitment integrity.
+Users can edit rules anytime and choose to keep progress or reset to Day 1.
+Keeping progress never changes past days; only today is judged by the new rules.
 
 ## Component Structure
 
@@ -190,4 +192,4 @@ Test streak logic manually:
 1. Complete all tasks → verify streak increments
 2. Miss 1 day → verify continues
 3. Miss 2 consecutive days → verify reset modal appears
-4. Edit rules → verify reset to Day 0
+4. Edit rules → verify "keep progress" leaves past days alone and "reset" goes to Day 1

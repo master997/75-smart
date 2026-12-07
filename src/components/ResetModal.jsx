@@ -11,7 +11,7 @@ function ResetModal({ missedDays, onAcknowledge }) {
         </h2>
 
         <p className="text-gray-500 mb-6">
-          You missed {missedDays} consecutive days. Your challenge has been reset to Day 0.
+          You missed {missedDays} consecutive days. Your challenge has been reset to Day 1.
         </p>
 
         <div className="border-l-2 border-gray-700 pl-4 py-2 text-left mb-8">

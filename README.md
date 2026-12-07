@@ -29,9 +29,9 @@ npm run build
 
 1. Set your start date and customize your daily rules
 2. Complete all tasks each day to maintain your streak
-3. Miss 1 day? You get a warning
+3. Miss 1 day? Your streak breaks and you get a warning
 4. Miss 2 consecutive days? Challenge resets to Day 1
-5. Complete all 75 days to win!
+5. Complete day 75 without a reset to win!
 
 ## Tech Stack
 
