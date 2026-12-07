@@ -10,6 +10,7 @@ import {
   getTodayKey,
   completeChallenge,
   clearAllData,
+  withCurrentNumbers,
 } from "./utils/storage";
 import TasksTab from "./components/TasksTab";
 import ResetModal from "./components/ResetModal";
@@ -70,7 +71,8 @@ function getInitialState() {
 function App() {
   const [initial] = useState(getInitialState);
   const [activeTab, setActiveTab] = useState("tasks");
-  const [data, setData] = useState(initial.data);
+  const [savedData, setData] = useState(initial.data);
+  const data = withCurrentNumbers(savedData);
   const [storageError] = useState(initial.storageError);
   const [showResetModal, setShowResetModal] = useState(initial.showResetModal);
   const [showVictoryModal, setShowVictoryModal] = useState(

@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { format } from "date-fns";
-import { saveData, getTodayKey, DEFAULT_RULES, checkForWarning } from "../utils/storage";
+import { saveData, getTodayKey, DEFAULT_RULES, checkForWarning, withCurrentNumbers } from "../utils/storage";
 import { RulesEditor } from "./ui/RulesEditor";
 import quotes from "../../quotes.json";
 
@@ -23,26 +23,21 @@ function TasksTab({ data, setData, onStartChallenge }) {
       ? completedIds.filter((id) => id !== ruleId)
       : [...completedIds, ruleId];
 
-    const allComplete = newCompleted.length === data.rules.length;
-    const wasComplete = todayLog.allComplete;
-
-    const streakDelta = allComplete && !wasComplete ? 1 : !allComplete && wasComplete ? -1 : 0;
-
-    const newData = {
+    const newData = withCurrentNumbers({
       ...data,
       dailyLogs: {
         ...data.dailyLogs,
-        [todayKey]: { ...todayLog, completed: newCompleted, allComplete },
+        [todayKey]: {
+          ...todayLog,
+          completed: newCompleted,
+          allComplete: newCompleted.length === data.rules.length,
+        },
       },
-      challenge: {
-        ...data.challenge,
-        currentStreak: data.challenge.currentStreak + streakDelta,
-        longestStreak: Math.max(
-          data.challenge.longestStreak,
-          data.challenge.currentStreak + streakDelta
-        ),
-      },
-    };
+    });
+    newData.challenge.longestStreak = Math.max(
+      newData.challenge.longestStreak,
+      newData.challenge.currentStreak
+    );
 
     saveData(newData);
     setData(newData);

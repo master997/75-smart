@@ -78,6 +78,36 @@ export const calculateCurrentDay = (startDate) => {
   return differenceInDays(new Date(), parseISO(startDate)) + 1;
 };
 
+// Complete days in a row, ending today, or yesterday if today isn't finished
+export const calculateStreak = (data) => {
+  const today = new Date();
+  const isComplete = (date) =>
+    format(date, DATE_FORMAT) >= data.challenge.startDate &&
+    !!getDayLog(data, date)?.allComplete;
+
+  let day = isComplete(today) ? today : subDays(today, 1);
+  let streak = 0;
+  while (isComplete(day)) {
+    streak += 1;
+    day = subDays(day, 1);
+  }
+  return streak;
+};
+
+// The stored day and streak go stale when a day passes without a check-in,
+// so they are always worked out again from the logs
+export const withCurrentNumbers = (data) => {
+  if (!data?.challenge?.startDate) return data;
+  return {
+    ...data,
+    challenge: {
+      ...data.challenge,
+      currentDay: calculateCurrentDay(data.challenge.startDate),
+      currentStreak: calculateStreak(data),
+    },
+  };
+};
+
 // ============================================
 // CHALLENGE OPERATIONS
 // ============================================
