@@ -45,7 +45,7 @@ function App() {
   };
 
   const handleStartChallenge = (rules, startDate) => {
-    handleSetData(initializeData(rules, startDate, data?.challenge));
+    handleSetData(initializeData(rules, startDate, data));
   };
 
   const handleResetAcknowledge = () => {

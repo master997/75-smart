@@ -121,18 +121,19 @@ export const withCurrentNumbers = (data) => {
 // CHALLENGE OPERATIONS
 // ============================================
 
-export const initializeData = (rules = DEFAULT_RULES, startDate = null, preserveStats = null) => {
+export const initializeData = (rules = DEFAULT_RULES, startDate = null, previous = null) => {
   const data = {
     rules,
     challenge: {
       ...startOn(startDate),
       currentDay: 1,
       currentStreak: 0,
-      longestStreak: preserveStats?.longestStreak || 0,
-      totalResets: preserveStats?.totalResets || 0,
-      totalCompletions: preserveStats?.totalCompletions || 0,
+      longestStreak: previous?.challenge?.longestStreak || 0,
+      totalResets: previous?.challenge?.totalResets || 0,
+      totalCompletions: previous?.challenge?.totalCompletions || 0,
       failureFund: 0,
     },
+    archive: previous?.archive || [],
     dailyLogs: {},
   };
   saveData(data);
@@ -214,6 +215,15 @@ export const checkForWarning = (data) => {
     : { showWarning: false };
 };
 
+// Empty the logs for a new attempt, keeping the old ones in the saved data
+const archiveLogs = ({ archive = [], challenge, rules, dailyLogs }) => ({
+  dailyLogs: {},
+  archive:
+    Object.keys(dailyLogs).length === 0
+      ? archive
+      : [...archive, { startDate: challenge.startDate, endedOn: getTodayKey(), rules, dailyLogs }],
+});
+
 export const resetChallenge = (data) => {
   const newData = {
     ...data,
@@ -225,7 +235,7 @@ export const resetChallenge = (data) => {
       totalResets: data.challenge.totalResets + 1,
     },
     victoryShown: null,
-    dailyLogs: {},
+    ...archiveLogs(data),
   };
   saveData(newData);
   return newData;
@@ -239,7 +249,7 @@ export const updateStartDate = (data, newDate) => {
       ...startOn(newDate),
     },
     victoryShown: null,
-    dailyLogs: {},
+    ...archiveLogs(data),
   };
   saveData(newData);
   return newData;
@@ -257,7 +267,7 @@ export const updateRules = (data, newRules) => {
       totalResets: data.challenge.totalResets + 1,
     },
     victoryShown: null,
-    dailyLogs: {},
+    ...archiveLogs(data),
   };
   saveData(newData);
   return newData;
@@ -297,7 +307,7 @@ export const returnToSetup = (data) => {
       currentStreak: 0,
     },
     victoryShown: null,
-    dailyLogs: {},
+    ...archiveLogs(data),
   };
   saveData(newData);
   return newData;
