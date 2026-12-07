@@ -130,6 +130,26 @@ export const initializeData = (rules = DEFAULT_RULES, startDate = null, preserve
   return data;
 };
 
+// Judge today against the current rules and update both streaks. The previous
+// longest streak is kept in today's log so that unticking can restore it.
+export const setTodayCompleted = (data, completed) => {
+  const today = getTodayKey();
+  const { longestBefore, ...todayLog } = data.dailyLogs[today] || { reflection: "" };
+  const allComplete = data.rules.every((rule) => completed.includes(rule.id));
+
+  const newData = withCurrentNumbers({
+    ...data,
+    dailyLogs: { ...data.dailyLogs, [today]: { ...todayLog, completed, allComplete } },
+  });
+  const { challenge, dailyLogs } = newData;
+  const longest = longestBefore ?? challenge.longestStreak;
+  challenge.longestStreak = Math.max(longest, challenge.currentStreak);
+  if (allComplete && challenge.currentStreak > longest) {
+    dailyLogs[today].longestBefore = longest;
+  }
+  return newData;
+};
+
 export const checkForReset = (data) => {
   if (!data?.challenge?.startDate) return { needsReset: false };
 
@@ -228,13 +248,12 @@ export const updateRulesWithoutReset = (data, newRules) => {
   }
 
   // Today is still open, so it is judged by the new rules
-  const todayLog = dailyLogs[today];
-  if (todayLog) {
-    const completed = todayLog.completed.filter((id) => newRules.some((r) => r.id === id));
-    dailyLogs[today] = { ...todayLog, completed, allComplete: completed.length === newRules.length };
+  let newData = { ...data, rules: newRules, dailyLogs };
+  if (dailyLogs[today]) {
+    const kept = dailyLogs[today].completed.filter((id) => newRules.some((r) => r.id === id));
+    newData = setTodayCompleted(newData, kept);
   }
 
-  const newData = { ...data, rules: newRules, dailyLogs };
   saveData(newData);
   return newData;
 };
