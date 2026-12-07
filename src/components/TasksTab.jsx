@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { format } from "date-fns";
+import { format, parseISO } from "date-fns";
 import { saveData, getTodayKey, DEFAULT_RULES, checkForWarning, setTodayCompleted } from "../utils/storage";
 import { RulesEditor } from "./ui/RulesEditor";
 import quotes from "../../quotes.json";
@@ -15,6 +15,7 @@ function TasksTab({ data, setData, onStartChallenge }) {
   const todayKey = getTodayKey();
   const todayLog = data.dailyLogs[todayKey] || { completed: [], allComplete: false, reflection: "" };
   const completedIds = todayLog.completed;
+  const notStarted = todayKey < data.challenge.startDate;
   const warningCheck = checkForWarning(data);
   const showWarning = warningCheck.showWarning && !warningDismissed;
 
@@ -50,11 +51,18 @@ function TasksTab({ data, setData, onStartChallenge }) {
       {/* Quote */}
       <Quote text={quote.text} author={quote.author} />
 
+      {notStarted && (
+        <p className="text-gray-400 text-sm">
+          Your challenge starts on {format(parseISO(data.challenge.startDate), "d MMMM yyyy")}.
+        </p>
+      )}
+
       {/* Task List */}
       <TaskList
         rules={data.rules}
         completedIds={completedIds}
         onToggle={handleToggleTask}
+        disabled={notStarted}
       />
 
       {/* All Complete Message */}
@@ -64,6 +72,7 @@ function TasksTab({ data, setData, onStartChallenge }) {
       <ReflectionInput
         value={todayLog.reflection}
         onChange={handleReflectionChange}
+        disabled={notStarted}
       />
     </div>
   );
@@ -99,7 +108,7 @@ function Quote({ text, author }) {
   );
 }
 
-function TaskList({ rules, completedIds, onToggle }) {
+function TaskList({ rules, completedIds, onToggle, disabled }) {
   return (
     <div className="space-y-3">
       {rules.map((rule, index) => {
@@ -117,6 +126,7 @@ function TaskList({ rules, completedIds, onToggle }) {
               type="checkbox"
               checked={isCompleted}
               onChange={() => onToggle(rule.id)}
+              disabled={disabled}
               className="flex-shrink-0"
             />
             <div className="flex-1 min-w-0">
@@ -143,7 +153,7 @@ function CompletionMessage() {
   );
 }
 
-function ReflectionInput({ value, onChange }) {
+function ReflectionInput({ value, onChange, disabled }) {
   return (
     <div>
       <label className="block text-gray-500 text-xs uppercase tracking-wider mb-3">
@@ -152,6 +162,7 @@ function ReflectionInput({ value, onChange }) {
       <textarea
         value={value}
         onChange={onChange}
+        disabled={disabled}
         placeholder="How did today go?"
         rows={3}
         className="w-full px-4 py-3 rounded-lg text-sm focus:ring-0 focus:border-gray-600"

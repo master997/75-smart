@@ -1,4 +1,4 @@
-import { format, differenceInDays, parseISO, subDays } from "date-fns";
+import { format, differenceInCalendarDays, parseISO, subDays } from "date-fns";
 
 const STORAGE_KEY = "75smartrules";
 const DATE_FORMAT = "yyyy-MM-dd";
@@ -83,7 +83,8 @@ export const getTodayKey = () => format(new Date(), DATE_FORMAT);
 
 export const calculateCurrentDay = (startDate) => {
   if (!startDate) return 0;
-  return differenceInDays(new Date(), parseISO(startDate)) + 1;
+  // Day 0 until the start date
+  return Math.max(0, differenceInCalendarDays(new Date(), parseISO(startDate)) + 1);
 };
 
 // Complete days in a row, ending today, or yesterday if today isn't finished
