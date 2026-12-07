@@ -20,6 +20,7 @@ function SettingsTab({ data, setData }) {
   const currentDay = calculateCurrentDay(data.challenge.startDate);
 
   const handleDateChange = (e) => {
+    if (!e.target.value) return; // the phone's date picker has a Clear button
     setPendingDate(e.target.value);
     setShowDateConfirm(true);
   };

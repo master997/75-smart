@@ -218,7 +218,7 @@ function Onboarding({ rules, onStart }) {
         <input
           type="date"
           value={startDate}
-          onChange={(e) => setStartDate(e.target.value)}
+          onChange={(e) => e.target.value && setStartDate(e.target.value)}
           className="w-full px-4 py-3 rounded-lg text-sm bg-gray-900 border border-gray-800 text-white focus:ring-0 focus:border-gray-600 [color-scheme:dark]"
         />
         <p className="text-gray-600 text-xs mt-2">
