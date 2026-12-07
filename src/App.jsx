@@ -10,7 +10,9 @@ import {
   getTodayKey,
   completeChallenge,
   clearAllData,
+  countVictory,
   hasEarnedVictory,
+  isVictoryCounted,
   withCurrentNumbers,
 } from "./utils/storage";
 import TasksTab from "./components/TasksTab";
@@ -36,7 +38,7 @@ function App() {
   const [savedData, setData] = useState(loadData);
   const data = withCurrentNumbers(savedData);
   const { needsReset, missedDays } = checkForReset(data);
-  const showVictoryModal = hasEarnedVictory(data) && !data.victoryShown;
+  const showVictoryModal = hasEarnedVictory(data) && !isVictoryCounted(data);
   const [preservedStats, setPreservedStats] = useState(null);
 
   const handleSetData = (newData) => {
@@ -55,8 +57,7 @@ function App() {
   };
 
   const handleVictoryClose = () => {
-    const newData = { ...data, victoryShown: true };
-    handleSetData(newData);
+    handleSetData(countVictory(data));
   };
 
   const handleVictoryStartNew = () => {

@@ -40,7 +40,7 @@ const getDayLog = (data, date) => {
 export const loadData = () => {
   try {
     const stored = localStorage.getItem(STORAGE_KEY);
-    return stored ? JSON.parse(stored) : null;
+    return stored ? migrateVictory(JSON.parse(stored)) : null;
   } catch {
     return null;
   }
@@ -162,10 +162,32 @@ export const setTodayCompleted = (data, completed) => {
 // Earned by completing day 75, or a later day if day 75 itself was missed
 export const hasEarnedVictory = (data) => {
   if (!data?.challenge?.startDate) return false;
+  if (isVictoryCounted(data)) return true;
   const day75 = format(addDays(parseISO(data.challenge.startDate), 74), DATE_FORMAT);
   return Object.entries(data.dailyLogs).some(
     ([dateKey, log]) => log.allComplete && dateKey >= day75
   );
+};
+
+// victoryShown holds the start date of the attempt whose victory was counted
+export const isVictoryCounted = (data) =>
+  data.victoryShown === data.challenge.startDate;
+
+export const countVictory = (data) => ({
+  ...data,
+  victoryShown: data.challenge.startDate,
+  challenge: {
+    ...data.challenge,
+    totalCompletions: (data.challenge.totalCompletions || 0) + 1,
+  },
+});
+
+// Older versions stored victoryShown: true, never counted the completion, and
+// kept the flag through resets
+const migrateVictory = (data) => {
+  if (data?.victoryShown !== true) return data;
+  const unflagged = { ...data, victoryShown: null };
+  return hasEarnedVictory(unflagged) ? countVictory(unflagged) : unflagged;
 };
 
 // Only meaningful for days that are over
@@ -202,6 +224,7 @@ export const resetChallenge = (data) => {
       currentStreak: 0,
       totalResets: data.challenge.totalResets + 1,
     },
+    victoryShown: null,
     dailyLogs: {},
   };
   saveData(newData);
@@ -215,6 +238,7 @@ export const updateStartDate = (data, newDate) => {
       ...data.challenge,
       ...startOn(newDate),
     },
+    victoryShown: null,
     dailyLogs: {},
   };
   saveData(newData);
@@ -232,6 +256,7 @@ export const updateRules = (data, newRules) => {
       currentStreak: 0,
       totalResets: data.challenge.totalResets + 1,
     },
+    victoryShown: null,
     dailyLogs: {},
   };
   saveData(newData);
