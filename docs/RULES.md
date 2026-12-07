@@ -10,7 +10,7 @@ disagreed, Mohammed chose on 2026-12-07; both sides are quoted below.
 | R3 | **The past is fixed.** "Keep progress" edits never change a past day. Only today is re-judged against the new list. |
 | R4 | **Day number** = calendar days since the start date, plus 1. Never negative; 0 before the start date. Shown as at most 75. |
 | R5 | **Current streak** = complete days in a row, ending today, or yesterday if today isn't finished yet. One missed day breaks it; the challenge carries on. |
-| R6 | **Longest streak** never drops because of a miss, a reset or a rule edit, and never counts a day that was ticked by mistake and unticked. |
+| R6 | **Longest streak** never drops because of a miss or a reset. If today stops being complete (a box is unticked, or a rule is added), today stops counting towards it. |
 | R7 | **Reset** is demanded when, and only when, yesterday and the day before were both missed. One miss gives a warning. The restart day is Day 1. |
 | R8 | **Missed** = a finished day, on or after the start date, that was not complete. Days before the date was entered (a backdated start) are neither done nor missed. |
 | R9 | **Victory** is earned by completing day 75 or later without a reset. Date alone never earns it. Once earned, absence can't turn it into a reset, it is counted exactly once, and a later attempt can earn another. |
