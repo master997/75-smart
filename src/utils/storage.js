@@ -1,4 +1,4 @@
-import { format, differenceInCalendarDays, parseISO, subDays } from "date-fns";
+import { addDays, format, differenceInCalendarDays, parseISO, subDays } from "date-fns";
 
 const STORAGE_KEY = "75smartrules";
 const DATE_FORMAT = "yyyy-MM-dd";
@@ -159,6 +159,15 @@ export const setTodayCompleted = (data, completed) => {
   return newData;
 };
 
+// Earned by completing day 75, or a later day if day 75 itself was missed
+export const hasEarnedVictory = (data) => {
+  if (!data?.challenge?.startDate) return false;
+  const day75 = format(addDays(parseISO(data.challenge.startDate), 74), DATE_FORMAT);
+  return Object.entries(data.dailyLogs).some(
+    ([dateKey, log]) => log.allComplete && dateKey >= day75
+  );
+};
+
 // Only meaningful for days that are over
 const wasMissed = (data, date) => {
   const { startDate, trackedFrom = startDate } = data.challenge;
@@ -166,7 +175,7 @@ const wasMissed = (data, date) => {
 };
 
 export const checkForReset = (data) => {
-  if (!data?.challenge?.startDate) return { needsReset: false };
+  if (!data?.challenge?.startDate || hasEarnedVictory(data)) return { needsReset: false };
 
   const today = new Date();
   return wasMissed(data, subDays(today, 1)) && wasMissed(data, subDays(today, 2))
@@ -175,7 +184,7 @@ export const checkForReset = (data) => {
 };
 
 export const checkForWarning = (data) => {
-  if (!data?.challenge?.startDate) return { showWarning: false };
+  if (!data?.challenge?.startDate || hasEarnedVictory(data)) return { showWarning: false };
 
   const today = new Date();
   return wasMissed(data, subDays(today, 1)) && !wasMissed(data, subDays(today, 2))

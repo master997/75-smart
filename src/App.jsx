@@ -10,6 +10,7 @@ import {
   getTodayKey,
   completeChallenge,
   clearAllData,
+  hasEarnedVictory,
   withCurrentNumbers,
 } from "./utils/storage";
 import TasksTab from "./components/TasksTab";
@@ -29,56 +30,13 @@ const TABS = [
   { id: "settings", label: "Settings" },
 ];
 
-// Compute initial state once before first render
-function getInitialState() {
-  if (!isStorageAvailable()) {
-    return {
-      storageError: true,
-      data: null,
-      showResetModal: false,
-      showVictoryModal: false,
-      missedDays: 0,
-    };
-  }
-
-  const stored = loadData();
-  let showResetModal = false;
-  let showVictoryModal = false;
-  let missedDays = 0;
-
-  if (stored) {
-    const resetCheck = checkForReset(stored);
-    if (resetCheck.needsReset) {
-      missedDays = resetCheck.missedDays;
-      showResetModal = true;
-    }
-
-    const day = calculateCurrentDay(stored.challenge.startDate);
-    if (day >= 75 && !stored.victoryShown) {
-      showVictoryModal = true;
-    }
-  }
-
-  return {
-    storageError: false,
-    data: stored,
-    showResetModal,
-    showVictoryModal,
-    missedDays,
-  };
-}
-
 function App() {
-  const [initial] = useState(getInitialState);
+  const [storageError] = useState(() => !isStorageAvailable());
   const [activeTab, setActiveTab] = useState("tasks");
-  const [savedData, setData] = useState(initial.data);
+  const [savedData, setData] = useState(loadData);
   const data = withCurrentNumbers(savedData);
-  const [storageError] = useState(initial.storageError);
-  const [showResetModal, setShowResetModal] = useState(initial.showResetModal);
-  const [showVictoryModal, setShowVictoryModal] = useState(
-    initial.showVictoryModal
-  );
-  const [missedDays] = useState(initial.missedDays);
+  const { needsReset, missedDays } = checkForReset(data);
+  const showVictoryModal = hasEarnedVictory(data) && !data.victoryShown;
   const [preservedStats, setPreservedStats] = useState(null);
 
   const handleSetData = (newData) => {
@@ -94,13 +52,11 @@ function App() {
 
   const handleResetAcknowledge = () => {
     handleSetData(resetChallenge(data));
-    setShowResetModal(false);
   };
 
   const handleVictoryClose = () => {
     const newData = { ...data, victoryShown: true };
     handleSetData(newData);
-    setShowVictoryModal(false);
   };
 
   const handleVictoryStartNew = () => {
@@ -110,7 +66,6 @@ function App() {
     // Clear data to go to onboarding
     clearAllData();
     setData(null);
-    setShowVictoryModal(false);
   };
 
   if (storageError) {
@@ -155,7 +110,7 @@ function App() {
         )}
       </main>
 
-      {showResetModal && (
+      {needsReset && (
         <ResetModal
           missedDays={missedDays}
           onAcknowledge={handleResetAcknowledge}
