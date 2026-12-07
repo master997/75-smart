@@ -8,8 +8,7 @@ import {
   checkForReset,
   resetChallenge,
   getTodayKey,
-  completeChallenge,
-  clearAllData,
+  returnToSetup,
   countVictory,
   hasEarnedVictory,
   isVictoryCounted,
@@ -39,7 +38,6 @@ function App() {
   const data = withCurrentNumbers(savedData);
   const { needsReset, missedDays } = checkForReset(data);
   const showVictoryModal = hasEarnedVictory(data) && !isVictoryCounted(data);
-  const [preservedStats, setPreservedStats] = useState(null);
 
   const handleSetData = (newData) => {
     setData(newData);
@@ -47,9 +45,7 @@ function App() {
   };
 
   const handleStartChallenge = (rules, startDate) => {
-    const newData = initializeData(rules, startDate, preservedStats);
-    setPreservedStats(null);
-    handleSetData(newData);
+    handleSetData(initializeData(rules, startDate, data?.challenge));
   };
 
   const handleResetAcknowledge = () => {
@@ -61,33 +57,27 @@ function App() {
   };
 
   const handleVictoryStartNew = () => {
-    // Get stats to preserve for next challenge
-    const stats = completeChallenge(data);
-    setPreservedStats(stats);
-    // Clear data to go to onboarding
-    clearAllData();
-    setData(null);
+    handleSetData(returnToSetup(countVictory(data)));
   };
 
   if (storageError) {
     return <StorageError />;
   }
 
-  const currentDay = data?.challenge?.startDate
-    ? calculateCurrentDay(data.challenge.startDate)
-    : 0;
+  const inSetup = !data?.challenge?.startDate;
+  const currentDay = inSetup ? 0 : calculateCurrentDay(data.challenge.startDate);
 
   const progressPercent = calculateProgress(data);
 
   return (
     <div className="min-h-screen bg-black">
       <Header
-        data={data}
+        data={inSetup ? null : data}
         currentDay={currentDay}
         progressPercent={progressPercent}
       />
 
-      {data && (
+      {!inSetup && (
         <TabNavigation
           tabs={TABS}
           activeTab={activeTab}
@@ -96,7 +86,7 @@ function App() {
       )}
 
       <main className="max-w-lg mx-auto px-4 py-8">
-        {!data ? (
+        {inSetup ? (
           <TasksTab
             data={data}
             setData={handleSetData}

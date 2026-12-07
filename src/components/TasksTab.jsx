@@ -8,8 +8,8 @@ function TasksTab({ data, setData, onStartChallenge }) {
   const [quote] = useState(() => quotes[Math.floor(Math.random() * quotes.length)]);
   const [warningDismissed, setWarningDismissed] = useState(false);
 
-  if (!data) {
-    return <Onboarding onStart={onStartChallenge} />;
+  if (!data?.challenge?.startDate) {
+    return <Onboarding rules={data?.rules || DEFAULT_RULES} onStart={onStartChallenge} />;
   }
 
   const todayKey = getTodayKey();
@@ -171,7 +171,7 @@ function ReflectionInput({ value, onChange, disabled }) {
   );
 }
 
-function Onboarding({ onStart }) {
+function Onboarding({ rules, onStart }) {
   const [startDate, setStartDate] = useState(format(new Date(), "yyyy-MM-dd"));
 
   const handleSave = (rules) => {
@@ -223,7 +223,7 @@ function Onboarding({ onStart }) {
           Your Rules
         </label>
         <RulesEditor
-          initialRules={DEFAULT_RULES}
+          initialRules={rules}
           onSave={handleSave}
           saveButtonText="Start Challenge"
         />

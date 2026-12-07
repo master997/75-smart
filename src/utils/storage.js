@@ -284,11 +284,21 @@ export const updateRulesWithoutReset = (data, newRules) => {
   return newData;
 };
 
-export const completeChallenge = (data) => {
-  // Increment completion counter and return stats for new challenge
-  return {
-    totalCompletions: (data.challenge.totalCompletions || 0) + 1,
-    longestStreak: Math.max(data.challenge.longestStreak || 0, data.challenge.currentStreak || 0),
-    totalResets: data.challenge.totalResets || 0,
+// Back to the setup screen. A null start date marks setup in the saved data, so
+// a refresh there loses nothing.
+export const returnToSetup = (data) => {
+  const newData = {
+    ...data,
+    challenge: {
+      ...data.challenge,
+      startDate: null,
+      trackedFrom: null,
+      currentDay: 0,
+      currentStreak: 0,
+    },
+    victoryShown: null,
+    dailyLogs: {},
   };
+  saveData(newData);
+  return newData;
 };
