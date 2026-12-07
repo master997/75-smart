@@ -19,6 +19,14 @@ const formatDate = (date) => {
   return format(date, DATE_FORMAT);
 };
 
+// A challenge can start in the past. Days before the date was entered were never
+// tracked, so they are neither done nor missed.
+const startOn = (date) => {
+  const startDate = formatDate(date);
+  const today = formatDate();
+  return { startDate, trackedFrom: startDate > today ? startDate : today };
+};
+
 // Helper to get day log for a specific date
 const getDayLog = (data, date) => {
   const key = format(date, DATE_FORMAT);
@@ -116,7 +124,7 @@ export const initializeData = (rules = DEFAULT_RULES, startDate = null, preserve
   const data = {
     rules,
     challenge: {
-      startDate: formatDate(startDate),
+      ...startOn(startDate),
       currentDay: 1,
       currentStreak: 0,
       longestStreak: preserveStats?.longestStreak || 0,
@@ -134,7 +142,7 @@ export const initializeData = (rules = DEFAULT_RULES, startDate = null, preserve
 // longest streak is kept in today's log so that unticking can restore it.
 export const setTodayCompleted = (data, completed) => {
   const today = getTodayKey();
-  const { longestBefore, ...todayLog } = data.dailyLogs[today] || { reflection: "" };
+  const { longestBefore, rules: _rules, ...todayLog } = data.dailyLogs[today] || { reflection: "" };
   const allComplete = data.rules.every((rule) => completed.includes(rule.id));
 
   const newData = withCurrentNumbers({
@@ -150,22 +158,17 @@ export const setTodayCompleted = (data, completed) => {
   return newData;
 };
 
+// Only meaningful for days that are over
+const wasMissed = (data, date) => {
+  const { startDate, trackedFrom = startDate } = data.challenge;
+  return format(date, DATE_FORMAT) >= trackedFrom && !getDayLog(data, date)?.allComplete;
+};
+
 export const checkForReset = (data) => {
   if (!data?.challenge?.startDate) return { needsReset: false };
 
   const today = new Date();
-  const currentDay = calculateCurrentDay(data.challenge.startDate);
-
-  if (currentDay <= 2) return { needsReset: false };
-
-  const yesterdayLog = getDayLog(data, subDays(today, 1));
-  const dayBeforeLog = getDayLog(data, subDays(today, 2));
-
-  const bothDaysMissed =
-    (!yesterdayLog || !yesterdayLog.allComplete) &&
-    (!dayBeforeLog || !dayBeforeLog.allComplete);
-
-  return bothDaysMissed
+  return wasMissed(data, subDays(today, 1)) && wasMissed(data, subDays(today, 2))
     ? { needsReset: true, missedDays: 2 }
     : { needsReset: false };
 };
@@ -174,21 +177,9 @@ export const checkForWarning = (data) => {
   if (!data?.challenge?.startDate) return { showWarning: false };
 
   const today = new Date();
-  const currentDay = calculateCurrentDay(data.challenge.startDate);
-
-  if (currentDay <= 1) return { showWarning: false };
-
-  const yesterdayLog = getDayLog(data, subDays(today, 1));
-  const dayBeforeLog = getDayLog(data, subDays(today, 2));
-
-  const yesterdayIncomplete = !yesterdayLog || !yesterdayLog.allComplete;
-  const dayBeforeComplete = dayBeforeLog?.allComplete === true;
-
-  if (yesterdayIncomplete && (currentDay <= 2 || dayBeforeComplete)) {
-    return { showWarning: true, missedYesterday: true };
-  }
-
-  return { showWarning: false };
+  return wasMissed(data, subDays(today, 1)) && !wasMissed(data, subDays(today, 2))
+    ? { showWarning: true, missedYesterday: true }
+    : { showWarning: false };
 };
 
 export const resetChallenge = (data) => {
@@ -196,7 +187,7 @@ export const resetChallenge = (data) => {
     ...data,
     challenge: {
       ...data.challenge,
-      startDate: formatDate(),
+      ...startOn(),
       currentDay: 1,
       currentStreak: 0,
       totalResets: data.challenge.totalResets + 1,
@@ -212,7 +203,7 @@ export const updateStartDate = (data, newDate) => {
     ...data,
     challenge: {
       ...data.challenge,
-      startDate: formatDate(newDate),
+      ...startOn(newDate),
     },
     dailyLogs: {},
   };
@@ -226,7 +217,7 @@ export const updateRules = (data, newRules) => {
     rules: newRules,
     challenge: {
       ...data.challenge,
-      startDate: formatDate(),
+      ...startOn(),
       currentDay: 1,
       currentStreak: 0,
       totalResets: data.challenge.totalResets + 1,
