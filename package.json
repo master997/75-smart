@@ -5,19 +5,21 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "tsc && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
     "test": "vitest",
     "test:e2e": "playwright test",
     "test:mutation": "stryker run",
-    "prove": "node scripts/prove-regressions.mjs"
+    "prove": "scripts/prove-regressions.sh",
+    "typecheck": "tsc"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.18",
     "date-fns": "^4.1.0",
     "react": "^19.2.0",
-    "react-dom": "^19.2.0"
+    "react-dom": "^19.2.0",
+    "valibot": "^1.6.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.1",
@@ -26,21 +28,22 @@
     "@stryker-mutator/vitest-runner": "^10.1.1",
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.1",
+    "@types/node": "^26.6.11",
     "@types/react": "^19.2.5",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^5.1.1",
-    "autoprefixer": "^10.4.23",
     "eslint": "^9.39.1",
     "eslint-plugin-react-hooks": "^7.0.1",
-    "eslint-plugin-react-refresh": "^0.4.24",
+    "eslint-plugin-react-you-might-not-need-an-effect": "^1.4.0",
+    "eslint-plugin-sonarjs": "^4.2.3",
     "fast-check": "^4.11.0",
-    "globals": "^16.5.0",
     "jsdom": "^27.4.0",
-    "postcss": "^8.5.6",
+    "knip": "^6.53.0",
     "tailwindcss": "^4.1.18",
+    "typescript": "<6.1",
+    "typescript-eslint": "^8.74.0",
     "vite": "^7.2.4",
     "vite-plugin-pwa": "^1.2.0",
-    "vitest": "^4.0.17",
-    "workbox-window": "^7.4.0"
+    "vitest": "^4.0.17"
   }
 }

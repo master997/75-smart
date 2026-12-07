@@ -1,0 +1,10 @@
+{
+  "$schema": "./node_modules/@stryker-mutator/core/schema/stryker-schema.json",
+  "testRunner": "vitest",
+  "vitest": { "configFile": "vitest.stryker.config.ts" },
+  "mutate": ["src/challenge.ts", "src/storage.ts"],
+  "ignorePatterns": [".claude", "dist", "test-results"],
+  "coverageAnalysis": "perTest",
+  "reporters": ["clear-text", "progress", "html", "json"],
+  "thresholds": { "high": 95, "low": 90, "break": 90 }
+}
