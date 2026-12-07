@@ -1,0 +1,52 @@
+import { expect, it } from "vitest";
+import recorded from "../test/fixtures/recorded-c938dd8.json";
+import {
+  KEY, addDays, day, resetShown, shownDay, shownStats, shownStreak, stored, tickAll, victoryShown, visit, warningShown,
+} from "../test/driver";
+
+// Raw localStorage recorded from a real browser session on c938dd8.
+const load = (session, action) => {
+  const step = recorded[session].find((s) => s.action === action);
+  localStorage.setItem(KEY, JSON.stringify(step.stored));
+  return step;
+};
+
+it("R14: past days that c938dd8 marked incomplete when a rule was added are repaired", async () => {
+  load("add a rule, keep progress", "add a 7th rule, keep progress");
+  await visit(day(11));
+  expect(resetShown()).toBe(false);
+  expect(shownDay()).toBe(11);
+  // The rule was added on day 10 and not done that day, so only day 10 was missed.
+  expect(warningShown()).toBe(true);
+  expect(shownStreak()).toBe(0);
+  await tickAll();
+  const complete = Object.entries(stored().dailyLogs).filter(([, log]) => log.allComplete);
+  expect(complete.map(([date]) => date)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 11].map(day));
+});
+
+it("R14: a start date moved back on c938dd8 does not cause a reset", async () => {
+  const { date } = load("move the start date back", "move start back 5 days");
+  await visit(date);
+  expect(resetShown()).toBe(false);
+  expect(shownDay()).toBe(15);
+  await tickAll();
+  await visit(addDays(date, 1));
+  expect(resetShown()).toBe(false);
+  expect(shownStreak()).toBe(1);
+});
+
+it("R14: a missed day recorded on c938dd8 shows the right streak", async () => {
+  const { date } = load("one missed day", "complete day 12");
+  await visit(date);
+  expect(shownDay()).toBe(12);
+  expect(shownStreak()).toBe(1);
+  expect(Object.keys(stored().dailyLogs)).toHaveLength(11);
+});
+
+it("R14: a victory put off on c938dd8 is counted", async () => {
+  const { date } = load("won, then maybe later", "maybe later, then complete day 75");
+  await visit(date);
+  expect(victoryShown()).toBe(false);
+  expect(warningShown()).toBe(false);
+  expect((await shownStats()).completions).toBe(1);
+});
