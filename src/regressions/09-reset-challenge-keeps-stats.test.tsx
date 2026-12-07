@@ -16,5 +16,5 @@ regression("R12: Reset Challenge keeps lifetime stats and the user's own rules",
   await begin();
   expect(shownDay()).toBe(1);
   expect(shownStreak()).toBe(0);
-  expect(await shownStats()).toMatchObject({ longest: 3, resets: 1 });
+  expect(await shownStats()).toEqual({ longest: 3, resets: 1, completions: 0 });
 });

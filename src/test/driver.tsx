@@ -130,7 +130,7 @@ export const resetShown = () => !!screen.queryByRole("heading", { name: "Challen
 export const victoryShown = () => !!screen.queryByRole("heading", { name: "You Did It!" });
 export const warningShown = () => !!screen.queryByText("You missed yesterday");
 
-const statCard = (label: string) => numberIn(screen.getByText(label).nextElementSibling?.textContent, /(\d+)/);
+const statCard = (label: string) => numberIn(screen.getByText(label).nextElementSibling?.textContent, /(-?\d+)/);
 export const shownStats = async () => {
   await tab("Stats");
   const stats = {
